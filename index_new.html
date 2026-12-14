@@ -361,12 +361,13 @@
  const currentYear = new Date().getFullYear();
  const groups = new Map();
  items.forEach(item => {
-   const year = Number(item.dataset.year);
+   const year = Number(item.dataset.year) || 0;
    if (year >= currentYear) return;
    const key = year <= 2020 ? '2020 and earlier' : String(year);
    if (!groups.has(key)) {
      const boundary = document.createElement('li');
      boundary.style.cssText = 'list-style:none;margin:12px 0;padding:4px 0;';
+     boundary.className = 'pub-year-toggle';
      const button = document.createElement('button');
      button.type = 'button';
      button.style.cssText = 'border:1px solid #607d8b;border-radius:16px;padding:5px 12px;cursor:pointer;font:inherit;background:#fff;color:#333;';
@@ -397,7 +398,8 @@
    const visibleOlder = new Set();
    groups.forEach((group, key) => {
      const matches = group.items.filter(item => matchesCategory(item, type));
-     group.boundary.style.display = !flatResults && matches.length ? 'list-item' : 'none';
+     group.boundary.hidden = flatResults || !matches.length;
+     group.boundary.style.setProperty('display', group.boundary.hidden ? 'none' : 'list-item', 'important');
      group.button.setAttribute('aria-expanded', String(group.open));
      group.button.textContent = (group.open ? 'Hide' : 'Show') + ' publications from ' + key + ' (' + matches.length + ')';
      if (group.open || flatResults) group.items.forEach(item => visibleOlder.add(item));
@@ -406,7 +408,7 @@
    items.forEach(item => {
      const match = (Number(item.dataset.year) >= currentYear || visibleOlder.has(item)) && matchesCategory(item, type) && terms.every(term => item.textContent.toLowerCase().includes(term));
      item.hidden = !match;
-     item.style.display = match ? 'list-item' : 'none';
+     item.style.setProperty('display', match ? 'list-item' : 'none', 'important');
      if (match) item.value = ++count;
    });
    buttons.forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.type === type)); button.style.backgroundColor = button.dataset.type === type ? '#607d8b' : '#fff'; button.style.color = button.dataset.type === type ? '#fff' : '#333'; });
