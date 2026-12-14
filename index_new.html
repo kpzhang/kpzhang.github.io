@@ -388,7 +388,8 @@
  function update() {
    const terms = search.value.toLowerCase().trim().split(/\s+/);
    const searching = search.value.trim() !== '';
-   const flatResults = searching || type !== 'All';
+   // Keep year groups collapsible for every category; search expands matches.
+   const flatResults = searching;
    const visibleOlder = new Set();
    groups.forEach((group, key) => {
      const matches = group.items.filter(item => matchesCategory(item, type));
@@ -408,7 +409,7 @@
    buttons.forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.type === type)); button.style.backgroundColor = button.dataset.type === type ? '#607d8b' : '#fff'; button.style.color = button.dataset.type === type ? '#fff' : '#333'; });
  }
  search.addEventListener('input', update);
- buttons.forEach(button => button.addEventListener('click', () => { type = button.dataset.type; if (type === 'All') groups.forEach(group => { group.open = false; }); update(); }));
+ buttons.forEach(button => button.addEventListener('click', () => { type = button.dataset.type; update(); }));
  update();
 })();
 		</script>
