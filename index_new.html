@@ -188,10 +188,9 @@
 		<button type="button" data-type="All" aria-pressed="true">All (211)</button>
 		<button type="button" data-type="Journal" aria-pressed="false">Journal (87)</button>
 		<button type="button" data-type="Conference" aria-pressed="false">Conference (81)</button>
-		<button type="button" data-type="Working Paper" aria-pressed="false">Working Papers (22)</button>
-		<button type="button" data-type="Forthcoming" aria-pressed="false">Forthcoming Papers (2)</button>
+		<button type="button" data-type="Working Paper" aria-pressed="false">Working (22)</button>
+		<button type="button" data-type="Forthcoming" aria-pressed="false">Forthcoming (2)</button>
 		</p>
-		<p id="pub-count" role="status"></p>
 
         <ol id="pub-list">
 		<li data-type="Conference" data-year="2027" style="border-bottom:1px solid #d5d5d5; padding:10px 0 12px; margin-bottom:6px;"><span class="pub-type-label" style="display:inline-block; font-size:0.75em; font-weight:600; line-height:1.4; padding:2px 7px; margin-right:5px; border:1px solid #b8c4ca; border-radius:4px; background:#eef2f4; color:#455a64; vertical-align:baseline;">Forthcoming · Conference</span> Zhonghao Li, Kunpeng Zhang, Kening Zheng, Xin Zou, Shuxi Liang, Xuming Hu, “Beyond Similarity: Complementary Retrieval for Efficient Multi-Hop Retrieval-Augmented Generation,” <em><a href="https://2027.eacl.org/">EACL</a></em>, 2027. </li>
@@ -440,7 +439,7 @@
  }
  buttons.forEach(button => {
    const category = button.dataset.type;
-   button.textContent = ({'Working Paper':'Working Papers','Forthcoming':'Forthcoming Papers'}[category] || category) + ' (' + items.filter(item => matchesCategory(item, category)).length + ')';
+   button.textContent = ({'Working Paper':'Working','Forthcoming':'Forthcoming'}[category] || category) + ' (' + items.filter(item => matchesCategory(item, category)).length + ')';
    Object.assign(button.style, {border:'1px solid #607d8b', borderRadius:'16px', padding:'5px 12px', cursor:'pointer', font:'inherit', marginBottom:'4px'});
  });
  Object.assign(search.style, {width:'100%', boxSizing:'border-box', padding:'8px', font:'inherit'});
@@ -463,7 +462,6 @@
      item.style.display = match ? 'list-item' : 'none';
      if (match) item.value = ++count;
    });
-   document.getElementById('pub-count').textContent = count + ' of ' + items.length + ' publications';
    buttons.forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.type === type)); button.style.backgroundColor = button.dataset.type === type ? '#607d8b' : '#fff'; button.style.color = button.dataset.type === type ? '#fff' : '#333'; });
  }
  search.addEventListener('input', update);
