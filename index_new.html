@@ -447,13 +447,14 @@
  function update() {
    const terms = search.value.toLowerCase().trim().split(/\s+/);
    const searching = search.value.trim() !== '';
+   const flatResults = searching || type !== 'All';
    const visibleOlder = new Set();
    groups.forEach((group, key) => {
      const matches = group.items.filter(item => matchesCategory(item, type));
-     group.boundary.style.display = !searching && matches.length ? 'list-item' : 'none';
+     group.boundary.style.display = !flatResults && matches.length ? 'list-item' : 'none';
      group.button.setAttribute('aria-expanded', String(group.open));
      group.button.textContent = (group.open ? 'Hide' : 'Show') + ' publications from ' + key + ' (' + matches.length + ')';
-     if (group.open || searching) group.items.forEach(item => visibleOlder.add(item));
+     if (group.open || flatResults) group.items.forEach(item => visibleOlder.add(item));
    });
    let count = 0;
    items.forEach(item => {
@@ -466,7 +467,7 @@
    buttons.forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.type === type)); button.style.backgroundColor = button.dataset.type === type ? '#607d8b' : '#fff'; button.style.color = button.dataset.type === type ? '#fff' : '#333'; });
  }
  search.addEventListener('input', update);
- buttons.forEach(button => button.addEventListener('click', () => { type = button.dataset.type; update(); }));
+ buttons.forEach(button => button.addEventListener('click', () => { type = button.dataset.type; if (type === 'All') groups.forEach(group => { group.open = false; }); update(); }));
  update();
 })();
 		</script>
