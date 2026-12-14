@@ -21,48 +21,6 @@
     	}
   	</style>
 
-	<style>
-    .publication-title-row {
-        display: flex;
-        align-items: flex-start;
-        gap: 0.5rem;
-    }
-
-    .abstract-toggle {
-        width: 26px;
-        height: 26px;
-        border: none;
-        border-radius: 50%;
-        background-color: #0066CC;
-        color: #fff;
-        font-size: 1.1rem;
-        font-weight: bold;
-        line-height: 1;
-        cursor: pointer;
-        flex-shrink: 0;
-        margin-top: 0.15rem;
-    }
-
-    .abstract-toggle:hover {
-        background-color: #004C99;
-    }
-
-    .abstract-box {
-        display: none;
-        margin: 0.6rem 0 0.8rem 0;
-        padding: 0.85rem 1rem;
-        background-color: #FFF4CC;
-        border-left: 5px solid #0066CC;
-        border-radius: 6px;
-        color: #222;
-        font-size: 0.95rem;
-    }
-
-    .abstract-box.show {
-        display: block;
-    }
-</style>
-	
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -86,6 +44,24 @@
             border-radius: 50%;
             margin-bottom: 1rem;
         }
+		.profile-icons {
+            text-align: center;
+            margin-top: -0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .profile-icons a {
+            display: inline-block;
+            margin: 0 6px;
+        }
+
+        .profile-icons img {
+            width: 24px;
+            height: 24px;
+            border-radius: 0;
+            margin-bottom: 0;
+            vertical-align: middle;
+        }
         main {
             max-width: 700px;
             margin: 2rem auto;
@@ -105,6 +81,10 @@
         a:hover {
             text-decoration: underline;
         }
+		.blt-h4 a,
+		.blt-h4 a:hover {
+    		text-decoration: none;
+		}
         footer {
             text-align: center;
             margin-top: 2rem;
@@ -129,46 +109,55 @@
 </head>
 <body>
     <header>
-        <!-- Replace with your actual picture URL -->
-        <img src="img/kz.png" alt="Kunpeng 'KZ' Zhang"></a>
-        <h2 class="blt-h2 blt-weight-bold">Kunpeng 'KZ' Zhang</h2>
+		<img src="img/kz.png" alt="Kunpeng 'KZ' Zhang">
+		<div class="profile-icons">
+            <a href="https://www.rhsmith.umd.edu/directory/kunpeng-zhang" target="_blank" title="Homepage">
+                <img src="img/home.png" alt="Homepage">
+            </a>
+
+            <a href="https://scholar.google.com/citations?user=rnpemAoAAAAJ&hl=en" target="_blank" title="Google Scholar">
+                <img src="img/gscholar.png" alt="Google Scholar">
+            </a>
+			<a href="mailto:kpzhang@umd.edu" title="Email">
+        		<img src="img/email.png" alt="Email">
+    		</a>
+        </div>
+        <h3 class="blt-h3 blt-weight-bold">Kunpeng 'KZ' Zhang</h3>
+		
     </header>
     <main>
         <p>
             I am an (applied) machine learning researcher. My current research interests lie in the development of 
-            artificial intelligence and representation learning in the context of business, specifically AI (LLM) in finance, marketing, and healthcare. 
-			I received my PhD in computer science from <a href='https://www.northwestern.edu/'>Northwestern University</a>.
-			I am currently an Associate Professor of Information Systems (<b>on sabbatical</b>), an Emerging Fellow in AI and Business Research at the <a href='https://www.rhsmith.umd.edu/'>Robert H. Smith School of Business</a>, <a href="https://umd.edu/">University of Maryland, College Park</a>.
+            artificial intelligence and representation learning in the context of business, specifically AI (LLMs and Agents) in marketing, finance (fintech), and healthcare. 
+			I received my PhD in computer science from <a href='https://www.northwestern.edu/'>Northwestern University</a> (Advisor: <a href='https://www.eecs.northwestern.edu/~choudhar/'>Alok Choudhary</a>).
+			I am currently an Associate Professor of Information Systems, an Emerging Fellow in AI and Business Research at the <a href='https://www.rhsmith.umd.edu/'>Robert H. Smith School of Business</a>, <a href="https://umd.edu/">University of Maryland, College Park</a>.
 			I am affiliated with <a href='https://amsc.umd.edu/'>AMSC</a>, <a href='https://mti.umd.edu/'>MTI</a>, and <a href='https://aim.umd.edu/'>AIM</a>.
             I was a (part time) research scientist at <a href="https://www.meta.com/">Meta</a> from 2024 to 2026.
         </p>
-        <p>
-            <a href="mailto:kpzhang@umd.edu">kpzhang@umd.edu</a><br />
-			VMH 4316, 7699 Mowatt Ln<br />
-			College park, MD 20740<br />
-			(301) 405-0702 (O)
-        </p>
-        <p>
-           <a href="https://scholar.google.com/citations?user=rnpemAoAAAAJ&hl=en" target="_blank" style="float:left;"><img src='img/gscholar.png' width="20" height="20" style="float:left; margin-right: 5px;">Google Scholar</a>
-		</p>
 		<p>
-		   <a href="https://aimaps.ai"><img src="./img/aimaps-logo.png" width="180"></a>
+		   <a href="https://aimaps.ai"><img src="./img/aimaps-logo.png" width="220"></a>
 		</p>
 
-		<div id="block-BQFF" class="theme-block">
-			<h2 class="blt-h2 blt-weight-bold">Research Group</h2>
+		<!--div id="block-BQFF" class="theme-block">
+			<h3 class="blt-h3 blt-weight-bold">Teaching</h3>
 			<hr class="space-sm">
-			<h3 class="blt-h3 blt-weight-bold">Current Students:</h3>
-    		<hr class="space-sm">
+				Big Data and AI Infrastructure (Undergraduate)<br />
+				Designing AI systems (FT-MBA)<br />
+				AI Augmented Data Processing and Analysis (MSBA)<br />
+				Machine Learning for Business Research (PhD)<br />
+				GenAI Workshop (Exec) <br />
+			<hr class="space-sm">
+	</div-->
+		
+		<div id="block-BQFF" class="theme-block">
+			<h3 class="blt-h3 blt-weight-bold">Research Group</h3>
+			<hr class="space-sm">
 			Lang Song, PhD in Applied Math (2020 - )<br />
 			Frankie H. Shi, PhD in IS (2022 - )<br />
 			Allen Li, PhD in IS (2025 - )<br />
-			Shuxi Liang, visiting PhD (2025 - )<br />
-			<hr class="space-sm">
-			<h3 class="blt-h3 blt-weight-bold">Former Students:</h3>
-    		<hr class="space-sm">
-			<a href='https://www.amazon.science/'>Efe Sertkaya</a>(2021 - 2026)<br />
-			<a href='https://www.cityu-dg.edu.cn/en/home'>Bingze Xu</a> (2020 - 2026)<br />
+			<a href='https://scholars.cityu.edu.hk/en/persons/shuxliang4/'>Shuxi Liang</a> (2025 - 2026)<br />
+			<a href='https://www.amazon.science/'>Efe Sertkaya</a> (2021 - 2026)<br />
+			<a href='https://sites.google.com/umd.edu/bingzexu'>Bingze Xu</a> (2020 - 2026)<br />
 			<a href='#'>Yuchen Hao</a> (2025-2026)<br />
 			<a href='https://myweb.cuhk.edu.cn/fengwei'>Wei Feng</a> (2020 - 2025)<br />
 			<a href='https://www.mtu.edu/business/people-groups/faculty/feiyu-e/'>Feiyu E</a> (Postdoc) (2023 - 2025)<br />
@@ -177,176 +166,74 @@
 			<a href='https://sites.google.com/view/dongcheng-zhang'>Dongcheng Zhang</a> (2019 - 2024)<br />
 			<hr class="space-sm">
 		</div>
+
+		<!--div id="block-BQFF" class="theme-block">
+			<h3 class="blt-h3 blt-weight-bold">Active Research Grants</h3>
+			<hr class="space-sm">
+				1. Smith Internal Research Grants x 2, $20,000<br />
+				2. From Hotspots to Help-Spots: GEOAI Risk-resource Mapping Platform for Gun Violence Prevention in Maryland, U.S. Department of Justice (DOJ), 08/2026 – 06/2027, $42,500<br />
+				3. A Novel Measure of Organizational Engagement with ESG Based on 2008-2023 Job Postings Data in the U.S., NSF, $300,000, 08/2024 – 08/2025<br />
+				4. Understanding Electronic Health Records via Multimodal Learning Algorithms for Integrating Disparate Health Data and Building Analytical Data Models for Health Economics and Outcomes Research, PiHealth, $220,000, 06/2022 – 05/026<br />
+				5. AI-Driven VC-Backed Startup Success Prediction Engine, Research Gift, $50,000 (under process)<br />
+			<hr class="space-sm">
+		</div-->
 		
-		<div id="block-BQFF" class="theme-block">
-    		<h2 class="blt-h2 blt-weight-bold">Recent Work (2026)</h2>
-    		<hr class="space-sm">
-
-			<h3 class="blt-h3 blt-weight-bold">Journal</h3>
-    		<hr class="space-sm">
-			
-		   <div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5842102'>Identifying AI Jobs in Online Job Postings: Existing Versus Newly Developed LLM-Based Approaches and A Dataset on Demand for AI Jobs among Russell 1000 Firms, 2018–2025</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Frankie H. Shi, Anil Gupta, Waverly W. Ding, and Kunpeng Zhang</p>
-						<p class="blt-p"><a href='https://huggingface.co/FrankieShih/umd_llm_based_ai_jobs_classifier'>[code]</a></p>
-						<p class="blt-p blt-color-b2">Model available upon request</p>
-					</div>
-				</div>
-				<hr class="space-md">
-		</div>
-
-		<div>
-    	<div class="row">
-        <div class="col-xs-12 false">
-
-            <div class="publication-title-row">
-                <button class="abstract-toggle" onclick="toggleAbstract(this)" aria-label="Toggle abstract">+</button>
-                <p class="blt-h4 blt-weight-bold">
-                    <a href='https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5842102'>Identifying AI Jobs in Online Job Postings: Existing Versus Newly Developed LLM-Based Approaches and A Dataset on Demand for AI Jobs among Russell 1000 Firms, 2018–2025</a>
-                </p>
-            </div>
-
-            <div class="abstract-box">
-                <strong>Abstract:</strong> Add the abstract for this paper here.
-            </div>
-
-            <hr class="space-4">
-            <p class="blt-p">Frankie H. Shi, Anil Gupta, Waverly W. Ding, and Kunpeng Zhang</p>
-            <p class="blt-p"><a href='https://huggingface.co/FrankieShih/umd_llm_based_ai_jobs_classifier'>[code]</a></p>
-            <p class="blt-p blt-color-b2">Model available upon request</p>
-
-        </div>
-    	</div>
-    	<hr class="space-md">
-		</div>
+		<section id="publications" class="theme-block">
+		<h3 class="blt-h3 blt-weight-bold">Publications</h3>
+		<hr class="space-sm">
+		<p>Recent publications, listed from newest to oldest. For the complete publication record, see <a href="https://scholar.google.com/citations?user=rnpemAoAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+		<label for="pub-search">Search publications</label><br>
+		<input id="pub-search" type="search" placeholder="Title, author, venue or year" size="30">
+		<p id="pub-filters" role="group" aria-label="Publication type">
+		<button type="button" data-type="All" aria-pressed="true">All (16)</button>
+		<button type="button" data-type="Journal" aria-pressed="false">Journal (8)</button>
+		<button type="button" data-type="Conference" aria-pressed="false">Conference (7)</button>
+		<button type="button" data-type="Working paper" aria-pressed="false">Working paper (1)</button>
+		</p>
+		<p id="pub-count" role="status"></p>
+		<ol id="pub-list">
+		<li data-type="Conference" data-year="2027"><strong>[Conference]</strong> Zhonghao Li, Kunpeng Zhang, Kening Zheng, Xin Zou, Shuxi Liang, Xuming Hu, “Beyond Similarity: Complementary Retrieval for Efficient Multi-Hop Retrieval-Augmented Generation,” <em><a href="https://2027.eacl.org/">EACL</a></em>, 2027. </li>
+		<li data-type="Conference" data-year="2027"><strong>[Conference]</strong> Minghui Liu, Aadi Palnitkar, Tahseen Rabbani, Kyle Rui Sang, Dixi Yao, Hyunwoo Jae, Shayan Shabihi, Kaiwen Chen, Fuheng Zhao, Kunpeng Zhang, Tian Li, Ce Zhang, Furong Huang, “Hold Onto That Thought: Assessing KV Cache Compression On Reasoning,” <em>EACL (Findings)</em>, 2027. </li>
+		<li data-type="Working paper" data-year="2026"><strong>[Working paper]</strong> Wei Jiang, Yaswanth Pothuru, Yusen Xia, Baozhong Yang, and Kunpeng Zhang, “<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7598660">Beyond the Firm: The Information Ecosystem of the Corporation</a>,” <em><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7598660">Working Paper [SSRN]</a></em>, 2026. </li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Wenxin Tai, Fan Zhou, Steve Azzolin, Goce Trajcevski, Ting Zhong, Kunpeng Zhang, and Philip S. Yu, “<a href="https://ieeexplore.ieee.org/abstract/document/11647000">Consensus-Driven Distillation for Trustworthy Explanations in Self-Interpretable GNNs</a>,” <em><a href="https://www.computer.org/csdl/journal/tp">IEEE Transactions on Pattern Analysis and Machine Intelligence</a></em>, 2026. [<a href="https://github.com/ICDM-UESTC/ConsensusDistillation">code</a>]</li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Tianjun Wu, Chao Min, Guolong Wang, Waverly W. Ding, and Kunpeng Zhang, “<a href="https://www.sciencedirect.com/science/article/pii/S0048733326001903">Data and Methods for Identifying Artificial Intelligence-Related Patents</a>,” <em>Research Policy</em>, 2026. [<a href="https://github.com/yusu2022/AIPat-Data-and-Methods-for-Identifying-Artificial-Intelligence-Related-Patents">Dataset and code</a>] Media coverage: <a href="https://phys.org/news/2026-11-flaws-widely-ai-patent-revealed.html#google_vignette">Phys.org</a>, <a href="https://www.news-medical.net/news/20261130/Researchers-Reveal-Flaws-In-Widely-Used-AI-Patent-Data-Introduce-More-Accurate-Alternative.aspx">News Medical</a></li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Ulf Bockenholt and Kunpeng Zhang, “<a href="https://www.sciencedirect.com/science/article/pii/S016781162600087X">Diagnosing Image-Ad Success: An Interpretable and Scalable Framework for Liking, Sharing, and Memorability</a>,” <em>International Journal of Research in Marketing</em>, 2026. [<a href="./Supplement/Supplement.pdf">Supplement</a>]</li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Pengyu Wang, Xucheng Luo, Wenxin Tai, Kunpeng Zhang, Goce Trajcevsky, and Fan Zhou, “<a href="https://dl.acm.org/doi/full/10.1145/3809159">Corrigendum: Score-based Graph Learning for Urban Flow Prediction</a>,” <em>ACM Transactions on Intelligent Systems and Technology</em>, 2026. </li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Liu Yu, Rongfan Li, Kunpeng Zhang, Siyuan Liu, Goce Trajcevski, Jin Wu, and Fan Zhou, “<a href="https://rdcu.be/ff8WR">GNN-Based Spatio-Temporal Manifold Learning: An Application of Landslide Prediction</a>,” <em>Machine Learning</em>, 2026. </li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Li Huang, Yanzhe Xie, Zizheng Wang, Qiang Gao, Kunpeng Zhang, and Philip S. Yu, “<a href="https://ieeexplore.ieee.org/abstract/document/11442701">Understanding Interactive Stock Dynamics via Sensitivity-aware Dependency Learning</a>,” <em>IEEE Transactions on Knowledge and Data Engineering (TKDE)</em>, 2026. </li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Pengfei Yang, Minyang Liu, Ting Zhong, Kunpeng Zhang, Philip S. Yu, and Fan Zhou, “<a href="https://ieeexplore.ieee.org/abstract/document/11408926">Interpolate-then-Detect: A New Framework of FMCW Radar Object Detection with Frame Interpolation for Autonomous Driving</a>,” <em>IEEE Transactions on Mobile Computing (TMC)</em>, 2026. </li>
+		<li data-type="Journal" data-year="2026"><strong>[Journal]</strong> Yi Yang, Yixuan Tang, Yangyang Fan, and Kunpeng Zhang, “<a href="https://doi.org/10.1287/isre.2023.0519">Learning from Earnings Calls: Graph-Based Conversational Modeling for Financial Prediction</a>,” <em>Information Systems Research (ISR)</em>, 2026. <a href="https://github.com/judiebig/Risk_Conversation">[code]</a></li>
+		<li data-type="Conference" data-year="2026"><strong>[Conference]</strong> Ce Li, Qiang Gao, Kunpeng Zhang, and Goce Trajcevski, “Impact of Incorporating Multiple Spatial Sources on Different Paradigms for Short-term Power Load Forecast [Experiment],” <em>SIGSPATIAL</em>, 2026. </li>
+		<li data-type="Conference" data-year="2026"><strong>[Conference]</strong> Zhongyang Liu, Haoyu Pei, Xiangyi Xiao, Xiaocong Du, Yihui Li, Suting Hong, Kunpeng Zhang, and Haipeng Zhang, “Beyond Isolated Investor: Predicting Startup Success via Roleplay-Based Collective Agents,” <em>IJCAI</em>, 2026. </li>
+		<li data-type="Conference" data-year="2026"><strong>[Conference]</strong> Haoyu Pei, Zhongyang Liu, Xiangyi Xiao, Xiaocong Du, Suting Hong, Kunpeng Zhang, and Haipeng Zhang, “Analyze Like a Venture Capitalist: Information-Gain and Knowledge Enhanced Graph Reasoning for Startup Success Prediction,” <em>ACL (Findings)</em>, 2026. </li>
+		<li data-type="Conference" data-year="2026"><strong>[Conference]</strong> Frankie H. Shi, Jin Zhang, and Kunpeng Zhang, “<a href="https://zhang-informatics.github.io/ICHI2026/">Enhancing Clinical Trial Patient Matching through Knowledge Augmentation and Reasoning with Multi-Agent</a>,” <em>ICHI</em>, 2026. </li>
+		<li data-type="Conference" data-year="2026"><strong>[Conference]</strong> Yanzhe Xie, Li Huang, Qiang Gao, Xueqin Chen, Fan Zhou, and Kunpeng Zhang, “Beyond Graph Priors: A Co-evolving Framework under Uncertainty for Enterprise Resilience Assessment,” <em>AAAI</em>, 2026. </li>
+		</ol>
+		<script>
+		(() => {
+ const search = document.getElementById('pub-search');
+ const buttons = [...document.querySelectorAll('#pub-filters button')];
+ const items = [...document.querySelectorAll('#pub-list li')];
+ let type = 'All';
+ function update() {
+   const terms = search.value.toLowerCase().trim().split(/\s+/);
+   let count = 0;
+   items.forEach(item => {
+     const match = (type === 'All' || item.dataset.type === type) && terms.every(term => item.textContent.toLowerCase().includes(term));
+     item.hidden = !match;
+     if (match) item.value = ++count;
+   });
+   document.getElementById('pub-count').textContent = count + ' of ' + items.length + ' publications';
+   buttons.forEach(button => { button.setAttribute('aria-pressed', String(button.dataset.type === type)); button.disabled = button.dataset.type === type; });
+ }
+ search.addEventListener('input', update);
+ buttons.forEach(button => button.addEventListener('click', () => { type = button.dataset.type; update(); }));
+ update();
+})();
+		</script>
+		</section>
 		
-		<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='https://rdcu.be/ff8WR'>GNN-Based Spatio-Temporal Manifold Learning: An Application of Landslide Prediction</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Liu Yu, Rongfan Li, Kunpeng Zhang, Siyuan Liu, Goce Trajcevski, Jin Wu, and Fan Zhou</p>
-						<p class="blt-p blt-color-b2">Machine Learning, Accepted</p>
-					</div>
-				</div>
-				<hr class="space-md">
-		</div>
-		<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='https://ieeexplore.ieee.org/abstract/document/11442701'>Understanding Interactive Stock Dynamics via Sensitivity-aware Dependency Learning</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Li Huang, Yanzhe Xie, Zizheng Wang, Qiang Gao, Kunpeng Zhang, and Philip S. Yu</p>
-						<p class="blt-p blt-color-b2">IEEE Transactions on Knowledge and Data Engineering (TKDE), 2026</p>
-					</div>
-				</div>
-				<hr class="space-md">
-		</div>
-			<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='https://ieeexplore.ieee.org/abstract/document/11408926'>Interpolate-then-Detect: A New Framework of FMCW Radar Object Detection with Frame Interpolation for Autonomous Driving</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Pengfei Yang, Minyang Liu, Ting Zhong, Kunpeng Zhang, Philip S. Yu, and Fan Zhou</p>
-						<p class="blt-p blt-color-b2">IEEE Transactions on Mobile Computing (TMC), 2026</p>
-					</div>
-				</div>
-				<hr class="space-md">
-		</div>
-			<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='https://doi.org/10.1287/isre.2023.0519'>Learning from Earnings Calls: Graph-Based Conversational Modeling for Financial Prediction</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Yi Yang, Yixuan Tang, Yangyang Fan, and Kunpeng Zhang</p>
-						<p class="blt-p blt-color-b2">Information Systems Research (ISR), 2026</p>
-						<p class="blt-p"><a href='https://github.com/judiebig/Risk_Conversation'>[code]</a></p>
-					</div>
-				</div>
-				<hr class="space-md">
-			</div>
-			
-			<h3 class="blt-h3 blt-weight-bold">Conference</h3>
-    		<hr class="space-sm">
-
-			<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='#'>Beyond Isolated Investor: Predicting Startup Success via Roleplay-Based Collective Agents</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Zhongyang Liu, Haoyu Pei, Xiangyi Xiao, Xiaocong Du, Yihui Li, Suting Hong, Kunpeng Zhang, and Haipeng Zhang</p>
-						<p class="blt-p blt-color-b2">IJCAI-ECAI, 2026</p>
-					</div>
-				</div>
-				<hr class="space-md">
-			</div>
-			
-			<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='#'>Analyze Like a Venture Capitalist: Information-Gain and Knowledge Enhanced Graph Reasoning for Startup Success Prediction</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Haoyu Pei, Zhongyang Liu, Xiangyi Xiao, Xiaocong Du, Suting Hong, Kunpeng Zhang, and Haipeng Zhang</p>
-						<p class="blt-p blt-color-b2">ACL Findings, 2026</p>
-					</div>
-				</div>
-				<hr class="space-md">
-			</div>
-			
-			<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='https://zhang-informatics.github.io/ICHI2026/'>Enhancing Clinical Trial Patient Matching through Knowledge Augmentation and Reasoning with Multi-Agent</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Frankie H. Shi, Jin Zhang, and Kunpeng Zhang</p>
-						<p class="blt-p blt-color-b2">ICHI, 2026</p>
-					</div>
-				</div>
-				<hr class="space-md">
-			</div>
-			<div>
-				<div class="row">
-					<div class="col-xs-12 false">
-						<p class="blt-h4 blt-weight-bold">
-          					<a href='#'>Beyond Graph Priors: A Co-evolving Framework under Uncertainty for Enterprise Resilience Assessment</a>
-        				</p>
-        				<hr class="space-4">
-						<p class="blt-p">Yanzhe Xie, Li Huang, Qiang Gao, Xueqin Chen, Fan Zhou, and Kunpeng Zhang </p>
-						<p class="blt-p blt-color-b2">AAAI, 2026</p>
-					</div>
-				</div>
-				<hr class="space-md">
-			</div>
-			
-		</div>
     </main>
-
-	<script>
-    function toggleAbstract(button) {
-        const abstractBox = button.closest(".col-xs-12").querySelector(".abstract-box");
-        abstractBox.classList.toggle("show");
-        button.textContent = abstractBox.classList.contains("show") ? "−" : "+";
-    }
-	</script>
-	
 </body>
 </html>
+
